@@ -64,7 +64,7 @@
     "@types/react": "^17.0.40",
     "@types/react-dom": "^17.0.13",
     "@types/react-router-dom": "^5.3.3",
-    "@types/snowpack-env": "^2.3.4",
+    "@types/snowpack-env": "^2.3.7",
     "@typescript-eslint/eslint-plugin": "^5.14.0",
     "@typescript-eslint/parser": "^5.14.0",
     "cli-progress": "^3.10.0",
